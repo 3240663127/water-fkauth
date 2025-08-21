@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# Env
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Build & dist
+build/
+dist/
+*.log
+logs/
+
+# Tools cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask instance folder (if used)
+instance/
